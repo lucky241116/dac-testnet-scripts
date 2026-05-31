@@ -10,6 +10,7 @@ wallets.json
 wallets.csv
 wallets*.json
 wallets*.csv
+!wallets.example.json
 proxies*
 proxy*
 *.exe
