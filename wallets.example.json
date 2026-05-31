@@ -1,0 +1,8 @@
+[
+  {
+    "index": "1",
+    "evmAddress": "0xYourWalletAddress",
+    "evmPrivateKey": "0xYourPrivateKey",
+    "twitterToken": ""
+  }
+]
