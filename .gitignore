@@ -1,0 +1,17 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.log
+*.xlsx
+*.xls
+wallets.json
+wallets.csv
+wallets*.json
+wallets*.csv
+proxies*
+proxy*
+*.exe
+dist/
+build/
